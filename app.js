@@ -27,7 +27,7 @@ app.use((req, res, next) => {
 });
 
 app.get('/', (req, res) => {
-    res.send('DevOps Final Project');
+    res.send('КТ3 App');
 });
 
 app.get('/health', (req, res) => {
